@@ -2,74 +2,81 @@ import Link from "next/link";
 import Image from "next/image";
 
 export const metadata = {
-  title: "Investment Focus: Sectors and Stage",
-  description: "Our investment focus: technology, gaming and esports, commodities, mining, financial services, consumer products and maritime.",
+  title: "Our Investment Focus: Sectors and Track Record",
+  description: "We back founders and businesses across natural resources, luxury and marine, gaming and esports, commodities, financial services, technology and consumer brands, with 15 years of experience from start-up to listing and exit.",
 };
+
+const whatWeDo = [
+  { title: "Founding and building", desc: "We set up and co-found companies, taking them from concept to operation." },
+  { title: "Early-stage and growth investment", desc: "We invest in promising businesses, including family and friends rounds, and stay involved as long-term partners." },
+  { title: "Strategic transactions", desc: "We take part in acquisitions, public listings and exits, drawing on direct experience of each stage." },
+];
 
 const sectors = [
   {
-    num: "01",
-    title: "Technology and digital",
-    desc: "We look for businesses that use technology to improve how people and organisations connect, work and transact — from software and platforms to digital services. We value sound fundamentals, capable leadership and a credible route to durable growth.",
-    tags: ["Software & platforms", "Digital services", "B2B technology"],
+    title: "Natural Resources and Mining",
+    tag: "Since 2010",
+    lead: "We back exploration and resource development, working with early-stage projects at the point where proving a deposit and securing capital make the biggest difference.",
+    body: "Our experience in this sector began in 2010, when we set up CMC Cameroon, an iron ore exploration company. It went on to complete a reverse takeover and list on London's AIM market as West African Minerals (WAFM), reaching a market capitalisation of about $300 million. That journey, from first concept to public listing, shapes how we support mining businesses today: with hands-on involvement, patient capital and a clear view of what each stage requires.",
   },
   {
-    num: "02",
-    title: "Gaming and esports",
-    desc: "Gaming and esports sit where entertainment, community and technology meet. We partner with teams and platforms building sustainable businesses around engaged audiences.",
-    tags: ["Game studios", "Esports platforms", "Gaming technology"],
+    title: "Luxury and Marine",
+    tag: "Since 2012",
+    lead: "We invest in premium brands and yacht services, where heritage, craftsmanship and service quality create lasting value.",
+    body: "Our experience in this sector includes the 2012 acquisition of Camper & Nicholsons, one of the most historic names in yachting. The brand was later sold to Fincantieri and Lai Sun Development, who invested in its next stage of growth. Having been part of that transaction, we understand what it takes to protect a legacy brand while building it for a new generation of owners and clients.",
   },
   {
-    num: "03",
-    title: "Gold trading and commodities",
-    desc: "We take a considered, long-term view of commodities, including gold trading. Our approach is disciplined, guided by fundamentals and a patient capital horizon.",
-    tags: ["Commodities", "Natural resources", "Long-term view"],
+    title: "Gaming and Esports",
+    tag: "Since 2014",
+    lead: "We support interactive entertainment and wagering technology, from esports platforms to studios building for a global audience.",
+    body: "Our experience began in 2014 with an investment in Unikrn, the esports wagering platform, which was sold to Entain in 2022 as Entain moved into esports wagering. We have since backed Irreverent Labs in 2021 and co-founded Behaviol (Meta11), an Australia-based gaming company, in the same year. Having been involved from early investment through to a successful exit, we know how to help gaming businesses grow in a fast-moving, global market.",
   },
   {
-    num: "04",
-    title: "Mining and natural resources",
-    desc: "We consider opportunities in mining and natural resources where operating discipline, responsible practice and a long horizon matter.",
-    tags: ["Mining operations", "Resource development", "Responsible practice"],
+    title: "Commodities",
+    tag: "Since 2025",
+    lead: "We take part in physical gold trading through a Luxembourg-based AMC structure, giving us exposure to a tangible, trusted asset with lasting global demand.",
+    body: "In 2025, we invested in a gold trading business in the UAE, one of the world's leading hubs for the gold trade. The structure combines the strength of Dubai's trading market with the regulatory standing of a European platform. We focus on well-structured, transparent businesses where disciplined operations and clear governance matter as much as the asset itself.",
   },
   {
-    num: "05",
-    title: "Financial services and asset management",
-    desc: "We support platforms and partners whose services remain relevant to their markets through changing conditions.",
-    tags: ["Asset management", "Financial platforms", "Enduring relevance"],
+    title: "Financial and Advisory Services",
+    tag: "Since 2023",
+    lead: "We build and support middle-office and partnership businesses that give firms an operational backbone across borders.",
+    body: "In 2023, we co-founded BBK Dubai in DMCC, which serves as the middle office of the UK-based BBK Partnership. Setting up in Dubai gave the partnership a regional base with strong connections across the Middle East, Africa and South Asia. We believe the best advisory businesses are supported by sound operations, clear processes and people who understand how to work across markets.",
   },
   {
-    num: "06",
-    title: "Consumer products",
-    desc: "We look at brands and products with loyal customers, clear positioning and models that can grow responsibly.",
-    tags: ["Consumer brands", "Loyal audiences", "Responsible growth"],
+    title: "Technology",
+    tag: "Since 2025",
+    lead: "We back early-stage and regional technology companies, particularly in emerging markets where local insight creates an edge.",
+    body: "In 2025, we invested in a Sri Lankan technology company, and our earlier work in gaming and esports technology, including Unikrn, Irreverent Labs and Behaviol (Meta11), gives us a strong understanding of how software-led businesses scale. We look for capable founders with a clear product vision and disciplined execution, and we stay involved as long-term partners as the business grows.",
   },
   {
-    num: "07",
-    title: "Maritime",
-    desc: "We consider businesses connected to shipping, vessels and marine services, where relationships, expertise and long-term thinking make the difference.",
-    tags: ["Shipping", "Marine services", "Long-term relationships"],
+    title: "Consumer and Lifestyle",
+    tag: "Since 2022",
+    lead: "We invest in emerging brands and platforms that connect directly with customers and are built for growth.",
+    body: "Our experience in this sector includes CPG Infinite in the Maldives, which we backed in 2022, Luthen in Australia, which we co-founded in 2025, and Exstill in Canada, where we joined the family and friends round in 2026. Working across three regions has shown us how strong brands are built: with a clear identity, a loyal customer base and the discipline to grow at the right pace. We look for founders with a distinctive product and a clear sense of who they are building for, and we stay involved as long-term partners.",
   },
 ];
 
-const stages = [
-  { title: "Early-stage and seed", desc: "Backing founders with clear ideas at the start of their journey." },
-  { title: "Growth-stage", desc: "Supporting companies with proven models ready to scale." },
-  { title: "Established businesses", desc: "Partnering with businesses with track records and enduring models." },
-  { title: "Strategic acquisitions", desc: "Considering acquisitions where we believe we can add meaningful value." },
-  { title: "Selected special situations", desc: "Engaging with complex opportunities where our approach fits." },
+const trackRecord = [
+  { year: "2010", activity: "Set up CMC Cameroon, an iron ore exploration company. It completed a reverse takeover and listed on London's AIM market as West African Minerals (WAFM), reaching a market capitalisation of about $300 million." },
+  { year: "2012", activity: "Part of the acquisition of Camper & Nicholsons, the historic yacht brand. It was later sold to Fincantieri and Lai Sun Development." },
+  { year: "2014", activity: "Invested in Unikrn, the esports wagering platform, which was sold to Entain in 2022." },
+  { year: "2021", activity: "Invested in Irreverent Labs." },
+  { year: "2021", activity: "Co-founded Behaviol, an Australia-based gaming company (Meta11)." },
+  { year: "2022", activity: "Invested in CPG Infinite, Maldives." },
+  { year: "2023", activity: "Co-founded BBK Dubai in DMCC, serving as the middle office of the UK-based BBK Partnership." },
+  { year: "2025", activity: "Invested in a gold trading business in the UAE, through a Luxembourg-based AMC." },
+  { year: "2025", activity: "Co-founded Luthen, Australia." },
+  { year: "2025", activity: "Invested in a Sri Lankan technology company." },
+  { year: "2026", activity: "Invested in the family and friends round of Exstill, Canada." },
 ];
 
-const lookFor = [
-  { title: "Capable, principled leadership", desc: "Leaders with a long-term view, integrity and openness to partnership." },
-  { title: "A clear, defensible business", desc: "A credible path to durable growth and a business model that makes sense." },
-  { title: "Openness to partnership", desc: "Transparency, good governance and genuine alignment on working together." },
-  { title: "Decision-making alignment", desc: "Agreement on how decisions are made and how progress is measured." },
-];
+const regions = ["Africa", "Europe", "Middle East", "South Asia", "Australia", "North America"];
 
 const faqs = [
   {
     q: "What kinds of businesses does SADE INVESTMENT consider?",
-    a: "We consider businesses across technology and digital, gaming and esports, commodities, mining and natural resources, financial services, consumer products and maritime, at different stages and in different markets.",
+    a: "We focus on natural resources and mining, luxury and marine, gaming and esports, commodities, financial and advisory services, technology, and consumer and lifestyle businesses. We found and co-found companies, invest at early and growth stages, and take part in acquisitions, listings and exits.",
   },
   {
     q: "Is this website an offer to invest?",
@@ -108,190 +115,117 @@ export default function InvestmentFocusPage() {
               Our Investment<br /><span className="text-[#c9a84c]">Focus</span>
             </h1>
             <p className="text-base text-[#4a5558] leading-relaxed">
-              We look for opportunities where careful judgement and a long-term view can work together. Our focus areas reflect the sectors we understand, the relationships we have, and the businesses we believe can create lasting value.
+              We back founders and businesses at the point where capital, operating experience and a global network can make the biggest difference. Over 15 years, our work has spanned natural resources, luxury marine, digital entertainment, financial services, commodities and technology, across Africa, Europe, the Middle East, South Asia, Australia and North America.
             </p>
           </div>
         </div>
       </section>
 
-      {/* Sectors — Bento Magazine Grid */}
+      {/* What We Do */}
       <section className="py-20 bg-[#faf8f3]">
         <div className="site-container">
           <div className="mb-12">
             <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#f2ede0] border border-[#c9a84c]/30 text-xs font-semibold tracking-widest text-[#0d1740] uppercase mb-4">
-              Sectors
+              What we do
             </div>
-            <h2 className="text-3xl sm:text-4xl font-medium text-[#0f1719] tracking-tight">Where we look</h2>
+            <h2 className="text-3xl sm:text-4xl font-medium text-[#0f1719] tracking-tight">From first concept to exit</h2>
           </div>
-
-          {/* Bento Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-
-            {/* 01 — Technology: featured dark hero card, col-span-2 */}
-            <div className="md:col-span-2 rounded-3xl bg-[#0d1740] p-8 sm:p-10 flex flex-col justify-between min-h-[280px] group transition-all duration-300 hover:bg-[#1e2d6e]">
-              <div className="flex items-start justify-between">
-                <span className="text-[80px] font-bold leading-none text-white/[0.08] select-none -mt-4 -ml-2">01</span>
-                <span className="text-[10px] font-mono tracking-widest text-[#c9a84c]/70 uppercase mt-1">Technology</span>
-              </div>
-              <div className="mt-auto">
-                <h3 className="text-2xl sm:text-3xl font-semibold text-white tracking-tight mb-3">Technology and digital</h3>
-                <p className="text-sm text-[#e8d4a0]/80 leading-relaxed max-w-md">
-                  We look for businesses that use technology to improve how people and organisations connect, work and transact — from software and platforms to digital services.
-                </p>
-                <div className="flex gap-2 mt-5 flex-wrap">
-                  {["Software & platforms", "Digital services", "B2B technology"].map(t => (
-                    <span key={t} className="text-[10px] px-2.5 py-1 rounded-full bg-white/10 text-[#e8d4a0] font-medium">{t}</span>
-                  ))}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            {whatWeDo.map((w, i) => (
+              <div key={w.title} className={`rounded-3xl p-8 flex flex-col gap-6 min-h-[220px] transition-all duration-300 hover:-translate-y-0.5 ${i === 0 ? "bg-[#0d1740] hover:bg-[#1e2d6e]" : "bg-white shadow-sm hover:shadow-md"}`}>
+                <span className={`text-[10px] font-mono tracking-widest uppercase ${i === 0 ? "text-[#c9a84c]/70" : "text-[#0d1740]/50"}`}>
+                  {String(i + 1).padStart(2, "0")}
+                </span>
+                <div className="mt-auto">
+                  <h3 className={`text-xl font-semibold mb-3 ${i === 0 ? "text-white" : "text-[#0f1719]"}`}>{w.title}</h3>
+                  <p className={`text-sm leading-relaxed ${i === 0 ? "text-[#e8d4a0]/80" : "text-[#475569]"}`}>{w.desc}</p>
                 </div>
               </div>
-            </div>
-
-            {/* 02 — Gaming: tall card */}
-            <div className="rounded-3xl bg-white p-8 flex flex-col justify-between min-h-[280px] shadow-sm transition-all duration-300 hover:shadow-md hover:-translate-y-0.5">
-              <span className="text-[10px] font-mono tracking-widest text-[#0d1740]/50 uppercase">02</span>
-              <div>
-                <h3 className="text-xl font-semibold text-[#0f1719] mb-3 mt-6">Gaming and esports</h3>
-                <p className="text-sm text-[#475569] leading-relaxed">
-                  Partnering with teams and platforms building sustainable businesses around engaged audiences at the intersection of culture and technology.
-                </p>
-              </div>
-              <div className="flex gap-2 mt-5 flex-wrap">
-                {["Game studios", "Esports platforms"].map(t => (
-                  <span key={t} className="text-[10px] px-2.5 py-1 rounded-full bg-[#faf8f3] text-neutral-600 font-medium">{t}</span>
-                ))}
-              </div>
-            </div>
-
-            {/* 03 — Gold trading: small card */}
-            <div className="rounded-3xl bg-white p-8 flex flex-col justify-between min-h-[220px] shadow-sm transition-all duration-300 hover:shadow-md hover:-translate-y-0.5">
-              <span className="text-[10px] font-mono tracking-widest text-[#0d1740]/50 uppercase">03</span>
-              <div>
-                <h3 className="text-lg font-semibold text-[#0f1719] mb-2 mt-4">Gold trading and commodities</h3>
-                <p className="text-sm text-[#475569] leading-relaxed">A considered, long-term view guided by fundamentals and a patient capital horizon.</p>
-              </div>
-            </div>
-
-            {/* 04 — Mining: small card */}
-            <div className="rounded-3xl bg-white p-8 flex flex-col justify-between min-h-[220px] shadow-sm transition-all duration-300 hover:shadow-md hover:-translate-y-0.5">
-              <span className="text-[10px] font-mono tracking-widest text-[#0d1740]/50 uppercase">04</span>
-              <div>
-                <h3 className="text-lg font-semibold text-[#0f1719] mb-2 mt-4">Mining and natural resources</h3>
-                <p className="text-sm text-[#475569] leading-relaxed">Operating discipline, responsible practice and a long horizon in resources.</p>
-              </div>
-            </div>
-
-            {/* 05 — Financial services: small card */}
-            <div className="rounded-3xl bg-white p-8 flex flex-col justify-between min-h-[220px] shadow-sm transition-all duration-300 hover:shadow-md hover:-translate-y-0.5">
-              <span className="text-[10px] font-mono tracking-widest text-[#0d1740]/50 uppercase">05</span>
-              <div>
-                <h3 className="text-lg font-semibold text-[#0f1719] mb-2 mt-4">Financial services</h3>
-                <p className="text-sm text-[#475569] leading-relaxed">Platforms and partners whose services remain relevant through changing conditions.</p>
-              </div>
-            </div>
-
-            {/* 06 — Consumer products: wide card col-span-2 */}
-            <div className="md:col-span-2 rounded-3xl bg-white p-8 sm:p-9 flex flex-col sm:flex-row gap-8 items-start min-h-[200px] shadow-sm transition-all duration-300 hover:shadow-md hover:-translate-y-0.5">
-              <div className="flex-1">
-                <span className="text-[10px] font-mono tracking-widest text-[#0d1740]/50 uppercase">06</span>
-                <h3 className="text-xl font-semibold text-[#0f1719] mb-3 mt-4">Consumer products</h3>
-                <p className="text-sm text-[#475569] leading-relaxed">Brands and products with loyal customers, clear positioning and models that can grow responsibly across markets.</p>
-              </div>
-              <div className="flex flex-wrap gap-2 sm:self-end">
-                {["Consumer brands", "Loyal audiences", "Responsible growth"].map(t => (
-                  <span key={t} className="text-[10px] px-2.5 py-1 rounded-full bg-[#faf8f3] text-neutral-600 font-medium">{t}</span>
-                ))}
-              </div>
-            </div>
-
-            {/* 07 — Maritime: single card */}
-            <div className="md:col-span-2 lg:col-span-1 rounded-3xl bg-white p-8 flex flex-col justify-between min-h-[200px] shadow-sm transition-all duration-300 hover:shadow-md hover:-translate-y-0.5">
-              <span className="text-[10px] font-mono tracking-widest text-[#0d1740]/50 uppercase">07</span>
-              <div>
-                <h3 className="text-lg font-semibold text-[#0f1719] mb-2 mt-4">Maritime</h3>
-                <p className="text-sm text-[#475569] leading-relaxed">Shipping, vessels and marine services — where relationships and long-term thinking make the difference.</p>
-              </div>
-            </div>
-
+            ))}
           </div>
         </div>
       </section>
 
-      {/* Investment Stage — Full-Bleed Dark Grid */}
+      {/* Sectors of Interest */}
+      <section className="py-20 bg-[#faf8f3] border-t border-neutral-200/80">
+        <div className="site-container">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+            <div>
+              <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#f2ede0] border border-[#c9a84c]/30 text-xs font-semibold tracking-widest text-[#0d1740] uppercase mb-4">
+                Sectors of interest
+              </div>
+              <h2 className="text-3xl sm:text-4xl font-medium text-[#0f1719] tracking-tight">Where we invest</h2>
+            </div>
+            <p className="text-sm text-[#475569] leading-relaxed max-w-sm">
+              Each sector is grounded in direct experience: businesses we have founded, backed, built and exited.
+            </p>
+          </div>
+          <div className="space-y-4">
+            {sectors.map((s, i) => (
+              <article key={s.title} className="bg-white rounded-3xl p-8 sm:p-10 shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 transition-all duration-300 hover:shadow-md">
+                <div className="lg:col-span-4">
+                  <div className="flex items-center gap-3 mb-4">
+                    <span className="text-[10px] font-mono tracking-widest text-[#0d1740]/50 uppercase">{String(i + 1).padStart(2, "0")}</span>
+                    <span className="text-[10px] px-2.5 py-1 rounded-full bg-[#f2ede0] text-[#8b6a14] font-semibold tracking-wide">{s.tag}</span>
+                  </div>
+                  <h3 className="text-2xl font-semibold text-[#0f1719] tracking-tight mb-3">{s.title}</h3>
+                  <p className="text-sm text-[#0d1740] font-medium leading-relaxed">{s.lead}</p>
+                </div>
+                <p className="lg:col-span-8 text-sm text-[#475569] leading-relaxed lg:border-l lg:border-neutral-200/80 lg:pl-10 self-center">{s.body}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Track Record */}
       <section className="bg-[#0d1740] border-t border-white/10">
-        {/* Header */}
         <div className="site-container pt-20 pb-12">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
             <div>
               <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/10 border border-white/20 text-xs font-semibold tracking-widest text-[#c9a84c] uppercase mb-4">
-                Investment stage
+                Track record
               </div>
-              <h2 className="text-3xl sm:text-4xl font-medium text-white tracking-tight">Flexible on stage</h2>
+              <h2 className="text-3xl sm:text-4xl font-medium text-white tracking-tight">15 years of building and backing</h2>
             </div>
             <p className="text-sm text-[#e8d4a0]/60 leading-relaxed max-w-sm">
-              What matters most is the quality of the people, the clarity of the opportunity and the fit with our long-term approach.
+              From start-up and listing to acquisition and exit, across six regions.
             </p>
           </div>
         </div>
-
-        {/* Full-bleed grid — flush, divided by hairlines */}
-        <div className="site-container">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-px bg-white/10 border border-white/10 rounded-3xl overflow-hidden">
-          {stages.map((s, i) => (
-            <div key={i} className={`group bg-[#0d1740] px-7 py-9 flex flex-col gap-6 transition-all duration-300 hover:bg-[#121f52] ${i === stages.length - 1 ? "sm:col-span-2 lg:col-span-1" : ""}`}>
-              <div className="flex items-start justify-between">
-                <span className="text-[10px] font-mono tracking-widest text-[#c9a84c]/60 uppercase">
-                  {String(i + 1).padStart(2, "0")}
-                </span>
-                <span className="text-6xl font-bold text-white/[0.05] leading-none select-none -mt-2">
-                  {String(i + 1).padStart(2, "0")}
-                </span>
-              </div>
-              <div>
-                <h3 className="text-sm font-semibold text-white mb-2 leading-snug group-hover:text-[#e8d4a0] transition-colors">{s.title}</h3>
-                <p className="text-xs text-[#e8d4a0]/50 leading-relaxed">{s.desc}</p>
-              </div>
-            </div>
-          ))}
+        <div className="site-container pb-20">
+          <ol className="border border-white/10 rounded-3xl overflow-hidden divide-y divide-white/10">
+            {trackRecord.map((t, i) => (
+              <li key={i} className="grid grid-cols-[72px_1fr] sm:grid-cols-[120px_1fr] gap-4 px-6 sm:px-8 py-5 transition-colors hover:bg-[#121f52]">
+                <span className="text-lg sm:text-xl font-bold text-[#c9a84c] tabular-nums">{t.year}</span>
+                <p className="text-sm text-[#e8d4a0]/80 leading-relaxed self-center">{t.activity}</p>
+              </li>
+            ))}
+          </ol>
         </div>
-        </div>
-
-        {/* Bottom padding */}
-        <div className="pb-20" />
       </section>
 
-      {/* Geography */}
+      {/* Our Approach */}
       <section className="py-20 bg-[#faf8f3] border-t border-neutral-200/80">
         <div className="site-container">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div>
               <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#f2ede0] border border-[#c9a84c]/30 text-xs font-semibold tracking-widest text-[#0d1740] uppercase mb-6">
-                Geography
+                Our approach
               </div>
-              <h2 className="text-3xl sm:text-4xl font-medium text-[#0f1719] tracking-tight mb-5">Our investment reach</h2>
-              <p className="text-sm text-[#475569] leading-relaxed mb-6">
-                Our investment reach covers Europe, North America, the Middle East, Asia-Pacific and selected African markets.
+              <h2 className="text-3xl sm:text-4xl font-medium text-[#0f1719] tracking-tight mb-5">Hands-on and patient</h2>
+              <p className="text-base text-[#475569] leading-relaxed">
+                We are hands-on and patient. We take board-level involvement where it adds value and look for founders with clear vision and disciplined execution. We have experience across the full cycle, from start-up and listing to acquisition and exit, and we use that experience to help each business grow and handle each transition well.
               </p>
+            </div>
+            <div className="bg-white rounded-3xl p-8 sm:p-10 border border-neutral-200/80 shadow-sm">
+              <h3 className="text-sm font-semibold text-[#0f1719] mb-2">Where we have worked</h3>
+              <p className="text-xs text-[#475569] leading-relaxed mb-6">Our investments and companies span six regions.</p>
               <div className="flex flex-wrap gap-2">
-                {["Europe", "North America", "Middle East", "Asia-Pacific", "Selected African markets"].map(r => (
-                  <span key={r} className="px-3 py-1.5 rounded-full text-xs font-medium bg-white border border-neutral-200/80 text-[#0f1719] shadow-sm">{r}</span>
+                {regions.map(r => (
+                  <span key={r} className="px-3 py-1.5 rounded-full text-xs font-medium bg-[#faf8f3] border border-neutral-200/80 text-[#0f1719]">{r}</span>
                 ))}
               </div>
-            </div>
-            <div className="space-y-4">
-              <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#f2ede0] border border-[#c9a84c]/30 text-xs font-semibold tracking-widest text-[#0d1740] uppercase mb-2">
-                What we look for in a partner
-              </div>
-              {lookFor.map((l, i) => (
-                <div key={i} className="bg-white rounded-2xl p-6 flex items-start gap-4 border border-neutral-200/80 shadow-sm card-glass-hover">
-                  <div className="w-8 h-8 rounded-lg bg-[#f2ede0] border border-[#c9a84c]/20 flex items-center justify-center text-[#0d1740] font-bold text-xs flex-shrink-0">
-                    {String(i + 1).padStart(2, "0")}
-                  </div>
-                  <div>
-                    <h4 className="text-sm font-semibold text-[#0f1719] mb-1">{l.title}</h4>
-                    <p className="text-xs text-[#475569] leading-relaxed">{l.desc}</p>
-                  </div>
-                </div>
-              ))}
             </div>
           </div>
         </div>
