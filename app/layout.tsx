@@ -1,29 +1,51 @@
-﻿import "./globals.css";
+import "./globals.css";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import ChatWidget from "@/components/ui/ChatWidget";
 import { SidebarProvider } from "@/components/layout/SidebarContext";
+import { COMPANY, SITE_URL } from "@/lib/site";
 
 export const metadata = {
-  title: { default: "SADE INVESTMENT | Private Investment Firm in Dubai", template: "%s | SADE INVESTMENT" },
-  description: "SADE INVESTMENT is a private investment firm in Dubai, UAE, making strategic investments and partnerships for long-term value creation.",
+  metadataBase: new URL(SITE_URL),
+  alternates: { canonical: "./" },
+  applicationName: "SADE INVESTMENT",
+  title: { default: "SADE INVESTMENT | Investment Holding Company, Abu Dhabi", template: "%s | SADE INVESTMENT" },
+  description: "SADE INVESTMENTS HOLDING LIMITED is an investment holding company registered in the Abu Dhabi Global Market (ADGM), focused on disciplined research, trusted partnerships and long-term value.",
   icons: { icon: "/favicon.ico" },
   openGraph: {
     type: "website",
     siteName: "SADE INVESTMENT",
-    title: "SADE INVESTMENT | Private Investment Firm in Dubai",
-    description: "SADE INVESTMENT is a private investment firm in Dubai, UAE, making strategic investments and partnerships for long-term value creation.",
+    locale: "en_AE",
+    title: "SADE INVESTMENT | Investment Holding Company, Abu Dhabi",
+    description: "SADE INVESTMENTS HOLDING LIMITED is an investment holding company registered in the Abu Dhabi Global Market (ADGM), focused on disciplined research, trusted partnerships and long-term value.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "SADE INVESTMENT | Private Investment Firm in Dubai",
-    description: "SADE INVESTMENT is a private investment firm in Dubai, UAE, making strategic investments and partnerships for long-term value creation.",
+    title: "SADE INVESTMENT | Investment Holding Company, Abu Dhabi",
+    description: "SADE INVESTMENTS HOLDING LIMITED is an investment holding company registered in the Abu Dhabi Global Market (ADGM), focused on disciplined research, trusted partnerships and long-term value.",
   },
 };
 
 export const viewport = {
   width: "device-width",
   initialScale: 1,
+};
+
+const organizationJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: COMPANY.brand,
+  legalName: COMPANY.legalName,
+  url: SITE_URL,
+  logo: `${SITE_URL}/logo.webp`,
+  slogan: COMPANY.tagline,
+  description: COMPANY.description,
+  identifier: {
+    "@type": "PropertyValue",
+    propertyID: COMPANY.registrationAuthority,
+    value: COMPANY.registrationNumber,
+  },
+  address: { "@type": "PostalAddress", ...COMPANY.address },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
@@ -33,6 +55,10 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+        />
       </head>
       <body className="bg-white">
         <SidebarProvider>

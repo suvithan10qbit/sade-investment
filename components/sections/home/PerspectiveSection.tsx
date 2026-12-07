@@ -4,7 +4,7 @@ import { FadeUp } from "@/components/ui/animations";
 export default function PerspectiveSection() {
   return (
     <section id="perspective" className="py-24 sm:py-32 bg-[#faf8f3]">
-      <div className="max-w-7xl mx-auto px-6 md:px-12">
+      <div className="site-container">
         <FadeUp className="max-w-3xl">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#f2ede0] border border-[#c9a84c]/30 text-xs font-semibold tracking-widest text-[#0d1740] uppercase mb-6">
             The SADE perspective

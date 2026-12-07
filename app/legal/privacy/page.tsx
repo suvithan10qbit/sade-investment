@@ -1,8 +1,8 @@
 import Link from "next/link";
 
 export const metadata = {
-  title: "Privacy Policy | SADE INVESTMENT",
-  description: "Privacy policy for SADE INVESTMENT — how we collect, use, and protect your personal data.",
+  title: "Privacy Policy",
+  description: "Privacy policy for SADE INVESTMENTS HOLDING LIMITED: how we collect, use and protect your personal data under the ADGM Data Protection Regulations 2021.",
 };
 
 export default function PrivacyPage() {
@@ -21,13 +21,14 @@ export default function PrivacyPage() {
         </div>
 
         <h1 className="text-3xl sm:text-4xl font-bold text-[#0f1719] tracking-tight mb-4">Privacy Policy</h1>
-        <p className="text-sm text-[#6b7280] mb-12">Last updated: November 2026</p>
+        <p className="text-sm text-[#6b7280] mb-12">Last updated: 7 December 2026</p>
 
         <div className="space-y-8 text-[#475569] leading-relaxed text-sm">
 
           <section>
             <h2 className="text-lg font-semibold text-[#0f1719] mb-3">1. Who we are</h2>
-            <p>SADE INVESTMENT is a private investment firm based in Dubai, United Arab Emirates. We are the data controller for the personal information collected through this website.</p>
+            <p>This website is operated by SADE INVESTMENTS HOLDING LIMITED, a private company limited by shares registered with the ADGM Registration Authority under number 34392, with its registered office at 2409C, 24, Tamouh Tower, Al Reem Island, Abu Dhabi, United Arab Emirates. We are the controller of the personal data collected through this website.</p>
+            <p className="mt-3">We process personal data in line with the ADGM Data Protection Regulations 2021.</p>
           </section>
 
           <section>
@@ -40,7 +41,7 @@ export default function PrivacyPage() {
               <li>Your phone number (optional)</li>
               <li>The nature of your enquiry and your message</li>
             </ul>
-            <p className="mt-3">We also collect standard technical data through website analytics, such as your IP address, browser type, and pages visited, to understand how our site is used.</p>
+            <p className="mt-3">Like most websites, our hosting provider automatically records limited technical data, such as IP address, browser type and the pages requested, in server logs for security and reliability. We do not use analytics or tracking tools.</p>
           </section>
 
           <section>
@@ -50,8 +51,9 @@ export default function PrivacyPage() {
               <li>Respond to your enquiry</li>
               <li>Manage our business relationship with you or your organisation</li>
               <li>Comply with our legal obligations</li>
+              <li>Protect this website against spam, fraud and misuse</li>
             </ul>
-            <p className="mt-3">We do not sell, rent, or share your personal data with third parties for marketing purposes.</p>
+            <p className="mt-3">We do not sell, rent, or share your personal data with third parties for marketing purposes. Enquiries submitted through the contact form are delivered to us by a third-party email service provider acting on our behalf.</p>
           </section>
 
           <section>

@@ -5,9 +5,9 @@ const regions = ["Europe", "North America", "Middle East", "Asia-Pacific", "Sele
 
 export default function CrossBorderSection() {
   return (
-    <section className="py-24 sm:py-32 bg-[#faf8f3] border-t border-neutral-200/80">
-      <div className="max-w-7xl mx-auto px-6 md:px-12">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+    <section className="py-24 sm:py-32 bg-[#faf8f3] border-t border-neutral-200/80 overflow-x-clip">
+      <div className="site-container">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           <FadeIn direction="left" className="space-y-6">
             <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#f2ede0] border border-[#c9a84c]/30 text-xs font-semibold tracking-widest text-[#0d1740] uppercase">
               A cross-border view
@@ -16,7 +16,7 @@ export default function CrossBorderSection() {
               Locally informed.<br />Globally connected.
             </h2>
             <p className="text-sm sm:text-base text-[#475569] leading-relaxed">
-              From our base in Dubai, our investment reach covers established and emerging markets, with a perspective shaped by relationships across geographies.
+              From our registered base in Abu Dhabi, our outlook covers established and emerging markets, with a perspective shaped by relationships across geographies.
             </p>
             <div className="flex flex-wrap gap-2 pt-2">
               {regions.map(r => (

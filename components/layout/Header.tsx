@@ -36,8 +36,8 @@ export default function Header() {
 
   return (
     <>
-      <header className={`sade-site-header fixed top-0 left-0 w-full z-50 py-3 px-6 md:px-12 transition-all duration-300 ${scrolled ? "bg-white/95 backdrop-blur-md shadow-sm border-b border-neutral-200/60" : "bg-white/90 backdrop-blur-sm border-b border-neutral-200/40"}`}>
-        <div className="max-w-7xl mx-auto flex items-center justify-between">
+      <header className={`sade-site-header fixed top-0 left-0 w-full z-50 transition-all duration-300 ${scrolled ? "bg-white/95 backdrop-blur-md shadow-sm border-b border-neutral-200/60" : "bg-white/90 backdrop-blur-sm border-b border-neutral-200/40"}`}>
+        <div className="site-container flex items-center justify-between">
           {/* Logo */}
           <Link href="/" className="flex items-center">
             <Image src="/logo.webp" alt="SADE INVESTMENT" width={200} height={66} className="h-14 w-auto object-contain" priority />
@@ -72,7 +72,7 @@ export default function Header() {
             <button
               onClick={() => setOpen(!open)}
               aria-label={open ? "Close menu" : "Open menu"}
-              className="lg:hidden w-10 h-10 flex flex-col items-center justify-center gap-[5px] rounded-full bg-[#0d1740] hover:bg-[#162056] transition-colors shadow-sm"
+              className="lg:hidden w-10 h-10 flex flex-col items-center justify-center gap-[5px] rounded-full bg-[#101C3A] hover:bg-[#172448] transition-colors shadow-sm"
             >
               {/* Top bar */}
               <span className={`block h-[1.5px] bg-white rounded-full transition-all duration-300 ease-in-out ${open ? "w-5 rotate-45 translate-y-[6.5px]" : "w-5"}`} />
@@ -117,7 +117,7 @@ export default function Header() {
               href={l.href}
               onClick={() => setOpen(false)}
               style={{ transitionDelay: open ? `${i * 40 + 80}ms` : "0ms" }}
-              className={`px-4 py-3 rounded-xl text-sm font-medium transition-all duration-300 ${open ? "opacity-100 translate-x-0" : "opacity-0 translate-x-4"} ${pathname === l.href ? "bg-[#0d1740] text-white font-semibold" : "text-neutral-700 hover:bg-neutral-100 hover:text-neutral-900"}`}
+              className={`px-4 py-3 rounded-xl text-sm font-medium transition-all duration-300 ${open ? "opacity-100 translate-x-0" : "opacity-0 translate-x-4"} ${pathname === l.href ? "bg-[#101C3A] text-white font-semibold" : "text-neutral-700 hover:bg-neutral-100 hover:text-neutral-900"}`}
             >
               {l.label}
             </Link>
@@ -126,7 +126,7 @@ export default function Header() {
 
         {/* Sidebar CTA */}
         <div className="px-4 py-6 border-t border-neutral-100">
-          <p className="text-xs text-neutral-400 mb-3 px-1">Dubai, United Arab Emirates</p>
+          <p className="text-xs text-neutral-400 mb-3 px-1">Abu Dhabi, United Arab Emirates</p>
           <Link
             href="/contact"
             onClick={() => setOpen(false)}

@@ -9,7 +9,7 @@ export default function StatementBand() {
 
   return (
     <section ref={ref} className="relative py-28 text-white overflow-hidden">
-      {/* Parallax Dubai image */}
+      {/* Parallax skyline image */}
       <motion.div
         className="absolute inset-0 z-0"
         style={{
@@ -24,7 +24,7 @@ export default function StatementBand() {
       <div className="absolute inset-0 bg-[#0d1740]/75 z-0" />
 
       {/* Content */}
-      <div className="relative z-10 max-w-4xl mx-auto px-6 md:px-12 text-center">
+      <div className="relative z-10 site-container site-container-narrow text-center">
         <motion.blockquote
           initial={{ opacity: 0, y: 32 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -41,7 +41,7 @@ export default function StatementBand() {
           transition={{ duration: 0.8, delay: 0.3 }}
           className="mt-6 text-sm text-[#c9a84c] font-medium tracking-widest uppercase"
         >
-          SADE INVESTMENT | Dubai
+          SADE INVESTMENT | Building lasting value
         </motion.p>
       </div>
     </section>

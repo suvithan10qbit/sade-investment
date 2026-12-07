@@ -5,7 +5,7 @@ export default function HowWeWorkSection() {
   return (
     <section className="py-24 sm:py-32 bg-[#faf8f3] border-t border-neutral-200/80 relative overflow-hidden">
       <div className="absolute inset-0 glow-teal-radial pointer-events-none" />
-      <div className="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
+      <div className="site-container relative z-10">
         <FadeUp className="max-w-2xl mb-14">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white border border-neutral-200 text-xs font-semibold tracking-widest text-[#0d1740] uppercase mb-4 shadow-sm">
             How we work
@@ -19,11 +19,11 @@ export default function HowWeWorkSection() {
         </FadeUp>
 
         {/* Bento Magazine Grid — 3 steps */}
-        <StaggerGrid className="grid grid-cols-1 sm:grid-cols-5 gap-4 mb-10">
+        <StaggerGrid className="grid grid-cols-1 md:grid-cols-5 gap-4 mb-10">
 
           {/* 01 Careful evaluation — dark hero, col-span-3, tall */}
-          <StaggerItem className="sm:col-span-3">
-            <div className="rounded-3xl bg-[#0d1740] p-10 flex flex-col justify-between min-h-[300px] transition-all duration-300 hover:bg-[#1e2d6e]">
+          <StaggerItem className="md:col-span-3">
+            <div className="h-full rounded-3xl bg-[#0d1740] p-8 sm:p-10 flex flex-col justify-between min-h-[300px] transition-all duration-300 hover:bg-[#1e2d6e]">
               <div>
                 <span className="text-[90px] font-bold leading-none text-white/[0.06] select-none -ml-2 -mt-4 block">01</span>
               </div>
@@ -40,7 +40,7 @@ export default function HowWeWorkSection() {
           </StaggerItem>
 
           {/* 02 & 03 stacked right, col-span-2 */}
-          <StaggerItem className="sm:col-span-2 flex flex-col gap-4">
+          <StaggerItem className="md:col-span-2 flex flex-col gap-4">
             {/* 02 Aligned partnership */}
             <div className="flex-1 rounded-3xl bg-white p-8 flex flex-col justify-between shadow-sm transition-all duration-300 hover:shadow-md hover:-translate-y-0.5">
               <div className="flex items-center justify-between">
