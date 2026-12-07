@@ -4,7 +4,7 @@ import Image from "next/image";
 export default function Footer() {
   return (
     <footer className="bg-[#eef1f3] text-neutral-600 py-16 border-t border-neutral-200/80">
-      <div className="max-w-7xl mx-auto px-6 md:px-12">
+      <div className="site-container">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 pb-14 border-b border-neutral-200/80">
           <div className="lg:col-span-1 space-y-4">
             <Image
@@ -15,7 +15,7 @@ export default function Footer() {
               className="h-14 w-auto object-contain"
             />
             <p className="text-xs text-neutral-500 font-medium tracking-wider italic">
-              Global perspective. Lasting value.
+              Building lasting value.
             </p>
             <p className="text-xs text-neutral-600 max-w-xs leading-relaxed">
               SADE INVESTMENTS HOLDING LIMITED. A private company limited by
@@ -110,6 +110,14 @@ export default function Footer() {
             <ul className="space-y-2 text-xs">
               <li>
                 <Link
+                  href="/legal/important-information"
+                  className="hover:text-[#0d1740] transition-colors"
+                >
+                  Important Information
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/legal/terms"
                   className="hover:text-[#0d1740] transition-colors"
                 >
@@ -137,7 +145,15 @@ export default function Footer() {
         </div>
         <div className="pt-8 space-y-3">
           <p className="text-[11px] text-neutral-500">
-            Information only. Not an offer or investment advice.
+            Information only. Not an offer or investment advice. SADE
+            INVESTMENTS HOLDING LIMITED does not carry on regulated financial
+            services activity and is not regulated by the FSRA.{" "}
+            <Link
+              href="/legal/important-information"
+              className="underline underline-offset-2 hover:text-[#0d1740]"
+            >
+              Important information
+            </Link>
           </p>
           <div className="flex flex-col md:flex-row items-start md:items-center justify-between text-[11px] text-neutral-500 gap-3">
             <p>© 2026 SADE INVESTMENTS HOLDING LIMITED. All rights reserved.</p>

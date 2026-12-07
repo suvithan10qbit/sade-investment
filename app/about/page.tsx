@@ -43,6 +43,10 @@ const goals = [
     "Explore new sectors and regions at a measured pace, with research guiding each step.",
   ],
   [
+    "Earn lasting trust",
+    "Establish a reputation for reliability, transparency and professionalism with every partner we work with.",
+  ],
+  [
     "Strengthen accountability",
     "Develop clear reporting and strong corporate governance as the business evolves.",
   ],
@@ -192,8 +196,8 @@ export default function AboutPage() {
               Meaningful ambition.
             </h2>
             <p>
-              Our goals express the direction we intend to take as we build a
-              reputation for reliability, transparency and professionalism.
+              Our goals express the direction we intend to take as the business
+              grows, measured by trust as much as by scale.
             </p>
             <p className="editorial-note">
               These are forward-looking ambitions, not forecasts or guarantees

@@ -26,6 +26,16 @@ const principles = [
     text: "Dividends may be declared by ordinary resolution on the directors' recommendation. The Articles permit non-cash distributions and the capitalisation of profits into shares.",
     source: "Articles 30, 34 & 36",
   },
+  {
+    title: "Directors' indemnity & insurance",
+    text: "The Articles permit the company to indemnify its directors and to purchase and maintain insurance for them, within the limits allowed by law.",
+    source: "Articles 52 & 53",
+  },
+  {
+    title: "Limited liability",
+    text: "The liability of members is limited to any amount unpaid on the shares they hold, as set out in the Articles of Association.",
+    source: "Article 2",
+  },
 ];
 export default function GovernancePage() {
   return (
@@ -81,6 +91,14 @@ export default function GovernancePage() {
               [
                 "Registered office",
                 "2409C, 24, Tamouh Tower, Al Reem Island, Abu Dhabi, UAE",
+              ],
+              [
+                "Licensed activity",
+                "Special purpose vehicle holding equity and non-equity assets",
+              ],
+              [
+                "Constitution",
+                "Articles of Association under the ADGM Companies Regulations 2020",
               ],
             ].map(([label, value]) => (
               <div key={label}>

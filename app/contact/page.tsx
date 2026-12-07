@@ -25,7 +25,7 @@ export default function ContactPage() {
   const [serverError, setServerError] = useState<string | null>(null);
   const [form, setForm] = useState({
     name: "", email: "", organisation: "", jobTitle: "", phone: "",
-    enquiryType: "", message: "", consent: false,
+    enquiryType: "", message: "", consent: false, website: "",
   });
   const [errors, setErrors] = useState<Record<string, string>>({});
 
@@ -53,6 +53,7 @@ export default function ContactPage() {
         phone: form.phone,
         enquiryType: form.enquiryType,
         message: form.message,
+        website: form.website,
       });
       if (result.ok) {
         setSubmitted(true);
@@ -60,7 +61,7 @@ export default function ContactPage() {
         setServerError(result.error);
       }
     } catch {
-      setServerError("Something went wrong. Please try again or email us directly.");
+      setServerError("Something went wrong. Please try again shortly.");
     } finally {
       setSending(false);
     }
@@ -73,7 +74,7 @@ export default function ContactPage() {
         <Image src="/Golden Hour Curves by the Water.png" alt="" fill className="object-cover object-center" priority />
         <div className="absolute inset-0 bg-gradient-to-r from-[#faf8f3] from-30% via-[#faf8f3]/85 via-50% to-transparent to-70%" />
         <div className="absolute inset-0 bg-gradient-to-b from-[#faf8f3]/60 via-transparent to-[#faf8f3]/30" />
-        <div className="relative z-10 w-full max-w-7xl mx-auto px-8 md:px-16 pt-36 pb-16">
+        <div className="relative z-10 w-full site-container pt-36 pb-16">
           <nav className="flex items-center gap-2 text-xs text-[#6b7280] mb-10">
             <Link href="/" className="hover:text-[#0d1740] transition-colors">Home</Link>
             <svg className="w-3 h-3 fill-current opacity-40" viewBox="0 0 20 20"><path fillRule="evenodd" clipRule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" /></svg>
@@ -96,7 +97,7 @@ export default function ContactPage() {
 
       {/* Form + Details */}
       <section className="py-20 bg-[#faf8f3]">
-        <div className="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-16">
+        <div className="site-container grid grid-cols-1 lg:grid-cols-12 gap-16">
           {/* Form */}
           <div className="lg:col-span-7">
             {submitted ? (
@@ -109,6 +110,13 @@ export default function ContactPage() {
               </div>
             ) : (
               <form onSubmit={handleSubmit} noValidate className="space-y-5">
+                {/* Honeypot: hidden from people, filled by spam bots */}
+                <div aria-hidden="true" className="absolute -left-[9999px] w-px h-px overflow-hidden">
+                  <label>
+                    Website
+                    <input type="text" tabIndex={-1} autoComplete="off" value={form.website} onChange={e => setForm(f => ({ ...f, website: e.target.value }))} />
+                  </label>
+                </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                   <div>
                     <label className="block text-xs font-semibold text-[#0f1719] mb-1.5">Name <span className="text-red-500">*</span></label>
@@ -244,7 +252,7 @@ export default function ContactPage() {
                 <div>
                   <h4 className="text-sm font-semibold text-amber-800 mb-2">Fraud and impersonation notice</h4>
                   <p className="text-xs text-amber-700 leading-relaxed">
-                    SADE INVESTMENT will never ask you to transfer money or share banking details through this website or through unsolicited messages. If you receive a message that appears to come from us and you are unsure, please contact us at the fraud reporting email above.
+                    SADE INVESTMENT will never ask you to transfer money or share banking details through this website or through unsolicited messages. If you receive a message that appears to come from us and you are unsure, do not respond. Verify it first by contacting us through this website.
                   </p>
                 </div>
               </div>
@@ -252,7 +260,7 @@ export default function ContactPage() {
 
             <div className="bg-white rounded-2xl p-5 border border-neutral-200/80 shadow-sm">
               <p className="text-xs text-[#64748b] leading-relaxed">
-                Dubai office: [Office address, Dubai, United Arab Emirates — to be confirmed]
+                <span className="block font-semibold text-[#0f1719] mb-1">Registered office</span>SADE INVESTMENTS HOLDING LIMITED, 2409C, 24, Tamouh Tower, Al Reem Island, Abu Dhabi, United Arab Emirates. ADGM registration no. 34392.
               </p>
             </div>
           </div>

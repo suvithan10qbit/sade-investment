@@ -1,4 +1,4 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 import Image from "next/image";
 
 export const metadata = {
@@ -10,7 +10,7 @@ const sectors = [
   {
     num: "01",
     title: "Technology and digital",
-    desc: "We look for businesses that use technology to improve how people and organisations connect, work and transact â€” from software and platforms to digital services. We value sound fundamentals, capable leadership and a credible route to durable growth.",
+    desc: "We look for businesses that use technology to improve how people and organisations connect, work and transact — from software and platforms to digital services. We value sound fundamentals, capable leadership and a credible route to durable growth.",
     tags: ["Software & platforms", "Digital services", "B2B technology"],
   },
   {
@@ -55,7 +55,7 @@ const stages = [
   { title: "Early-stage and seed", desc: "Backing founders with clear ideas at the start of their journey." },
   { title: "Growth-stage", desc: "Supporting companies with proven models ready to scale." },
   { title: "Established businesses", desc: "Partnering with businesses with track records and enduring models." },
-  { title: "Strategic acquisitions", desc: "Taking part in acquisitions where we can add meaningful value." },
+  { title: "Strategic acquisitions", desc: "Considering acquisitions where we believe we can add meaningful value." },
   { title: "Selected special situations", desc: "Engaging with complex opportunities where our approach fits." },
 ];
 
@@ -81,7 +81,7 @@ const faqs = [
   },
   {
     q: "Where is SADE INVESTMENT based?",
-    a: "Our base is in Dubai, United Arab Emirates. See our offices page for details.",
+    a: "SADE INVESTMENTS HOLDING LIMITED is registered in the Abu Dhabi Global Market (ADGM), with its registered office on Al Reem Island, Abu Dhabi. See our offices page for details.",
   },
 ];
 
@@ -93,7 +93,7 @@ export default function InvestmentFocusPage() {
         <Image src="/Dubai Skyline and Coastal Panorama.png" alt="" fill className="object-cover object-center" priority />
         <div className="absolute inset-0 bg-gradient-to-r from-[#faf8f3] from-30% via-[#faf8f3]/85 via-50% to-transparent to-70%" />
         <div className="absolute inset-0 bg-gradient-to-b from-[#faf8f3]/60 via-transparent to-[#faf8f3]/30" />
-        <div className="relative z-10 w-full max-w-7xl mx-auto px-8 md:px-16 pt-36 pb-16">
+        <div className="relative z-10 w-full site-container pt-36 pb-16">
           <nav className="flex items-center gap-2 text-xs text-[#6b7280] mb-10">
             <Link href="/" className="hover:text-[#0d1740] transition-colors">Home</Link>
             <svg className="w-3 h-3 fill-current opacity-40" viewBox="0 0 20 20"><path fillRule="evenodd" clipRule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" /></svg>
@@ -108,7 +108,7 @@ export default function InvestmentFocusPage() {
               Our Investment<br /><span className="text-[#c9a84c]">Focus</span>
             </h1>
             <p className="text-base text-[#4a5558] leading-relaxed">
-              We invest where we can combine careful judgement with patient capital. Our focus areas reflect the sectors we understand, the relationships we have, and the businesses we believe can create lasting value.
+              We look for opportunities where careful judgement and a long-term view can work together. Our focus areas reflect the sectors we understand, the relationships we have, and the businesses we believe can create lasting value.
             </p>
           </div>
         </div>
@@ -116,7 +116,7 @@ export default function InvestmentFocusPage() {
 
       {/* Sectors — Bento Magazine Grid */}
       <section className="py-20 bg-[#faf8f3]">
-        <div className="max-w-7xl mx-auto px-6 md:px-12">
+        <div className="site-container">
           <div className="mb-12">
             <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#f2ede0] border border-[#c9a84c]/30 text-xs font-semibold tracking-widest text-[#0d1740] uppercase mb-4">
               Sectors
@@ -125,12 +125,12 @@ export default function InvestmentFocusPage() {
           </div>
 
           {/* Bento Grid */}
-          <div className="grid grid-cols-1 sm:grid-cols-3 auto-rows-auto gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
 
             {/* 01 — Technology: featured dark hero card, col-span-2 */}
-            <div className="sm:col-span-2 rounded-3xl bg-[#0d1740] p-10 flex flex-col justify-between min-h-[280px] group transition-all duration-300 hover:bg-[#1e2d6e]">
+            <div className="md:col-span-2 rounded-3xl bg-[#0d1740] p-8 sm:p-10 flex flex-col justify-between min-h-[280px] group transition-all duration-300 hover:bg-[#1e2d6e]">
               <div className="flex items-start justify-between">
-                <span className="text-[80px] font-bold leading-none text-white/8 select-none -mt-4 -ml-2">01</span>
+                <span className="text-[80px] font-bold leading-none text-white/[0.08] select-none -mt-4 -ml-2">01</span>
                 <span className="text-[10px] font-mono tracking-widest text-[#c9a84c]/70 uppercase mt-1">Technology</span>
               </div>
               <div className="mt-auto">
@@ -190,7 +190,7 @@ export default function InvestmentFocusPage() {
             </div>
 
             {/* 06 — Consumer products: wide card col-span-2 */}
-            <div className="sm:col-span-2 rounded-3xl bg-white p-9 flex flex-col sm:flex-row gap-8 items-start min-h-[200px] shadow-sm transition-all duration-300 hover:shadow-md hover:-translate-y-0.5">
+            <div className="md:col-span-2 rounded-3xl bg-white p-8 sm:p-9 flex flex-col sm:flex-row gap-8 items-start min-h-[200px] shadow-sm transition-all duration-300 hover:shadow-md hover:-translate-y-0.5">
               <div className="flex-1">
                 <span className="text-[10px] font-mono tracking-widest text-[#0d1740]/50 uppercase">06</span>
                 <h3 className="text-xl font-semibold text-[#0f1719] mb-3 mt-4">Consumer products</h3>
@@ -204,7 +204,7 @@ export default function InvestmentFocusPage() {
             </div>
 
             {/* 07 — Maritime: single card */}
-            <div className="rounded-3xl bg-white p-8 flex flex-col justify-between min-h-[200px] shadow-sm transition-all duration-300 hover:shadow-md hover:-translate-y-0.5">
+            <div className="md:col-span-2 lg:col-span-1 rounded-3xl bg-white p-8 flex flex-col justify-between min-h-[200px] shadow-sm transition-all duration-300 hover:shadow-md hover:-translate-y-0.5">
               <span className="text-[10px] font-mono tracking-widest text-[#0d1740]/50 uppercase">07</span>
               <div>
                 <h3 className="text-lg font-semibold text-[#0f1719] mb-2 mt-4">Maritime</h3>
@@ -219,7 +219,7 @@ export default function InvestmentFocusPage() {
       {/* Investment Stage — Full-Bleed Dark Grid */}
       <section className="bg-[#0d1740] border-t border-white/10">
         {/* Header */}
-        <div className="max-w-7xl mx-auto px-6 md:px-12 pt-20 pb-14">
+        <div className="site-container pt-20 pb-12">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
             <div>
               <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/10 border border-white/20 text-xs font-semibold tracking-widest text-[#c9a84c] uppercase mb-4">
@@ -234,9 +234,10 @@ export default function InvestmentFocusPage() {
         </div>
 
         {/* Full-bleed grid — flush, divided by hairlines */}
-        <div className="border-t border-white/10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 divide-y sm:divide-y-0 divide-white/10 sm:divide-x">
+        <div className="site-container">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-px bg-white/10 border border-white/10 rounded-3xl overflow-hidden">
           {stages.map((s, i) => (
-            <div key={i} className="group px-8 py-10 flex flex-col gap-6 transition-all duration-300 hover:bg-white/[0.04]">
+            <div key={i} className={`group bg-[#0d1740] px-7 py-9 flex flex-col gap-6 transition-all duration-300 hover:bg-[#121f52] ${i === stages.length - 1 ? "sm:col-span-2 lg:col-span-1" : ""}`}>
               <div className="flex items-start justify-between">
                 <span className="text-[10px] font-mono tracking-widest text-[#c9a84c]/60 uppercase">
                   {String(i + 1).padStart(2, "0")}
@@ -252,14 +253,15 @@ export default function InvestmentFocusPage() {
             </div>
           ))}
         </div>
+        </div>
 
         {/* Bottom padding */}
-        <div className="pb-6" />
+        <div className="pb-20" />
       </section>
 
       {/* Geography */}
       <section className="py-20 bg-[#faf8f3] border-t border-neutral-200/80">
-        <div className="max-w-7xl mx-auto px-6 md:px-12">
+        <div className="site-container">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div>
               <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#f2ede0] border border-[#c9a84c]/30 text-xs font-semibold tracking-widest text-[#0d1740] uppercase mb-6">
@@ -297,7 +299,7 @@ export default function InvestmentFocusPage() {
 
       {/* FAQ */}
       <section className="py-20 bg-[#faf8f3] border-t border-neutral-200/80">
-        <div className="max-w-7xl mx-auto px-6 md:px-12">
+        <div className="site-container">
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
             <div>
               <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white border border-neutral-200 text-xs font-semibold tracking-widest text-[#0d1740] uppercase mb-4 shadow-sm">
@@ -330,7 +332,7 @@ export default function InvestmentFocusPage() {
 
       {/* CTA */}
       <section className="py-20 bg-[#faf8f3] border-t border-neutral-200/80">
-        <div className="max-w-7xl mx-auto px-6 md:px-12 text-center">
+        <div className="site-container text-center">
           <h2 className="text-3xl sm:text-4xl font-medium text-[#0f1719] tracking-tight mb-4">Have a proposal or partnership idea?</h2>
           <p className="text-sm text-[#475569] mb-8 max-w-lg mx-auto">We welcome a conversation. Tell us about your business and what you are looking for.</p>
           <Link href="/contact" className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full text-sm font-semibold bg-[linear-gradient(135deg,#8b6a14,#c9a84c,#e8d4a0)] text-[#0d1740] hover:opacity-90 transition-all shadow-md">

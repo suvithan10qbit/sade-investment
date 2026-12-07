@@ -114,8 +114,8 @@ export default function TermsPage() {
               </a>
             ))}
           </nav>
-          <Link href="/governance" className="editorial-text-link">
-            Company information &#8599;
+          <Link href="/legal/important-information" className="editorial-text-link">
+            Important information &#8599;
           </Link>
         </aside>
         <div className="legal-body">

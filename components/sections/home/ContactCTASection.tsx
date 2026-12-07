@@ -4,9 +4,9 @@ import { FadeUp } from "@/components/ui/animations";
 export default function ContactCTASection() {
   return (
     <section className="py-24 bg-[#faf8f3] border-t border-neutral-200/80">
-      <div className="max-w-5xl mx-auto px-6">
+      <div className="site-container"><div className="max-w-5xl mx-auto">
         <FadeUp>
-          <div className="rounded-3xl p-10 sm:p-16 border border-neutral-200 bg-white shadow-xl text-center relative overflow-hidden">
+          <div className="rounded-3xl px-6 py-10 sm:p-16 border border-neutral-200 bg-white shadow-xl text-center relative overflow-hidden">
             <div className="absolute -top-24 left-1/2 -translate-x-1/2 w-80 h-80 bg-[#f2ede0] rounded-full blur-3xl pointer-events-none" />
             <div className="relative z-10">
               <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#f2ede0] border border-[#c9a84c]/30 text-xs font-semibold tracking-widest text-[#0d1740] uppercase mb-4">
@@ -25,7 +25,7 @@ export default function ContactCTASection() {
             </div>
           </div>
         </FadeUp>
-      </div>
+      </div></div>
     </section>
   );
 }

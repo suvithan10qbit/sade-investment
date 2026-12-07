@@ -1,8 +1,8 @@
 import Link from "next/link";
 
 export const metadata = {
-  title: "Cookie Policy | SADE INVESTMENT",
-  description: "Cookie policy for SADE INVESTMENT — how we use cookies on this website.",
+  title: "Cookie Policy",
+  description: "Cookie policy for SADE INVESTMENTS HOLDING LIMITED: how we use cookies on this website.",
 };
 
 export default function CookiesPage() {
@@ -21,7 +21,7 @@ export default function CookiesPage() {
         </div>
 
         <h1 className="text-3xl sm:text-4xl font-bold text-[#0f1719] tracking-tight mb-4">Cookie Policy</h1>
-        <p className="text-sm text-[#6b7280] mb-12">Last updated: November 2026</p>
+        <p className="text-sm text-[#6b7280] mb-12">Last updated: 7 December 2026</p>
 
         <div className="space-y-8 text-[#475569] leading-relaxed text-sm">
 
@@ -32,12 +32,8 @@ export default function CookiesPage() {
 
           <section>
             <h2 className="text-lg font-semibold text-[#0f1719] mb-3">2. How we use cookies</h2>
-            <p>This website uses a minimal set of cookies to:</p>
-            <ul className="mt-3 space-y-1 list-disc list-inside">
-              <li>Ensure the website functions correctly (strictly necessary cookies)</li>
-              <li>Understand how visitors use the site, so we can improve it (analytics cookies)</li>
-            </ul>
-            <p className="mt-3">We do not use advertising or tracking cookies.</p>
+            <p>This website does not currently set any analytics, advertising or tracking cookies. Our hosting provider may use strictly necessary technical cookies or similar technologies to deliver the website securely and reliably.</p>
+            <p className="mt-3">If we introduce analytics or other non-essential cookies in future, we will update this policy and ask for your consent before setting them.</p>
           </section>
 
           <section>
@@ -54,13 +50,13 @@ export default function CookiesPage() {
                 <tbody>
                   <tr className="border-b border-neutral-100">
                     <td className="py-2 pr-4 font-medium text-[#0f1719]">Strictly necessary</td>
-                    <td className="py-2 pr-4">Required for the website to function. Cannot be disabled.</td>
+                    <td className="py-2 pr-4">Set by our hosting infrastructure where needed to deliver the website securely. Cannot be disabled.</td>
                     <td className="py-2">Session</td>
                   </tr>
                   <tr>
                     <td className="py-2 pr-4 font-medium text-[#0f1719]">Analytics</td>
-                    <td className="py-2 pr-4">Help us understand how visitors interact with the website.</td>
-                    <td className="py-2">Up to 2 years</td>
+                    <td className="py-2 pr-4">Not used.</td>
+                    <td className="py-2">–</td>
                   </tr>
                 </tbody>
               </table>

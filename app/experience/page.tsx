@@ -1,4 +1,4 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 import Image from "next/image";
 
 export const metadata = {
@@ -35,7 +35,7 @@ export default function ExperiencePage() {
         <Image src="/Dubai Skyline and Coastal Panorama.png" alt="" fill className="object-cover object-center" priority />
         <div className="absolute inset-0 bg-gradient-to-r from-[#faf8f3] from-30% via-[#faf8f3]/85 via-50% to-transparent to-70%" />
         <div className="absolute inset-0 bg-gradient-to-b from-[#faf8f3]/60 via-transparent to-[#faf8f3]/30" />
-        <div className="relative z-10 w-full max-w-7xl mx-auto px-8 md:px-16 pt-36 pb-16">
+        <div className="relative z-10 w-full site-container pt-36 pb-16">
           <nav className="flex items-center gap-2 text-xs text-[#6b7280] mb-10">
             <Link href="/" className="hover:text-[#0d1740] transition-colors">Home</Link>
             <svg className="w-3 h-3 fill-current opacity-40" viewBox="0 0 20 20"><path fillRule="evenodd" clipRule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" /></svg>
@@ -62,7 +62,7 @@ export default function ExperiencePage() {
 
       {/* Timeline */}
       <section className="py-20 bg-[#faf8f3]">
-        <div className="max-w-7xl mx-auto px-6 md:px-12">
+        <div className="site-container">
           <div className="mb-12">
             <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#f2ede0] border border-[#c9a84c]/30 text-xs font-semibold tracking-widest text-[#0d1740] uppercase mb-4">
               Timeline of investments
@@ -96,7 +96,7 @@ export default function ExperiencePage() {
 
       {/* Reading note */}
       <section className="py-16 bg-[#faf8f3] border-t border-neutral-200/80">
-        <div className="max-w-7xl mx-auto px-6 md:px-12">
+        <div className="site-container">
           <div className="max-w-2xl bg-white rounded-2xl p-8 border border-neutral-200/80 shadow-sm">
             <h3 className="text-base font-semibold text-[#0f1719] mb-3">Reading the timeline</h3>
             <ul className="space-y-2 text-sm text-[#475569]">
@@ -110,7 +110,7 @@ export default function ExperiencePage() {
 
       {/* CTA */}
       <section className="py-20 bg-[#faf8f3] border-t border-neutral-200/80">
-        <div className="max-w-7xl mx-auto px-6 md:px-12 text-center">
+        <div className="site-container text-center">
           <h2 className="text-3xl sm:text-4xl font-medium text-[#0f1719] tracking-tight mb-4">Interested in working together?</h2>
           <p className="text-sm text-[#475569] mb-8 max-w-lg mx-auto">We welcome conversations with businesses and partners who share our long-term view.</p>
           <Link href="/contact" className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full text-sm font-semibold bg-[linear-gradient(135deg,#8b6a14,#c9a84c,#e8d4a0)] text-[#0d1740] hover:opacity-90 transition-all shadow-md">

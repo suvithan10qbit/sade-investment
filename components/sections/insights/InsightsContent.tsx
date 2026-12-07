@@ -19,8 +19,8 @@ const comingSoon = [
   },
   {
     category: "Markets and regions",
-    title: "Dubai as a base for cross-border partnerships",
-    desc: "Why Dubai works as a practical base for building investment relationships across regions.",
+    title: "The UAE as a base for cross-border partnerships",
+    desc: "Why Abu Dhabi and the wider UAE work as a practical base for building investment relationships across regions.",
     readTime: "4 min read",
   },
 ];
@@ -33,8 +33,8 @@ export default function InsightsContent() {
   return (
     <>
       {/* Category filters */}
-      <section className="py-8 bg-white border-b border-neutral-200/80 sticky top-16 z-30">
-        <div className="max-w-7xl mx-auto px-6 md:px-12">
+      <section className="py-8 bg-white border-b border-neutral-200/80 sticky top-[70px] md:top-[92px] z-30">
+        <div className="site-container">
           <div className="flex items-center gap-2 overflow-x-auto pb-1" role="group" aria-label="Filter articles by category">
             <button
               onClick={() => setActive(null)}
@@ -67,7 +67,7 @@ export default function InsightsContent() {
 
       {/* Articles */}
       <section className="py-20 bg-[#faf8f3]">
-        <div className="max-w-7xl mx-auto px-6 md:px-12">
+        <div className="site-container">
           <div className="mb-10">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-50 border border-amber-200/60 text-xs text-amber-700 font-medium mb-2">
               <svg className="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20"><path fillRule="evenodd" clipRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" /></svg>
